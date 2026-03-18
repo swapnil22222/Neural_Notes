@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+
+# Large files
+data/
+*.mp4
+*.wav
+
+# Model caches
+.cache/
+huggingface/
+torch/
+
+# Chroma DB
+chroma_db/
+
+# OS
+.DS_Store
+Thumbs.db
